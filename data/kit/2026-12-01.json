@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-01",
+ "window_start": "2026-11-30T09:00:00+09:00",
+ "window_end": "2026-12-01T09:00:00+09:00",
+ "count": 3,
+ "items": [
+  {
+   "outlet": "한국대학신문",
+   "title": "울산과학대, 학생 4개 팀 디지텍 캡스톤디자인 경진대회 모두 입상",
+   "url": "https://news.unn.net/news/articleView.html?idxno=601691",
+   "published": "2026-11-30T16:50:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "동아일보",
+   "title": "닥공캠프, 부산서 2028학년도 대입전략 설명회 개최",
+   "url": "https://edu.donga.com/news/articleView.html?idxno=114142",
+   "published": "2026-11-30T10:18:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "대한경제",
+   "title": "[부산ㆍ경남 대학 브리핑 모음(11월30일)] 동서대 대학일자리플러스센터...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611272234235440017",
+   "published": "2026-11-30T09:22:00+09:00",
+   "via": "naver",
+   "in_title": false
+  }
+ ]
+}
