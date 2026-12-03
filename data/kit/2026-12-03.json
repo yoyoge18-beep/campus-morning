@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-03",
+ "window_start": "2026-12-02T09:00:00+09:00",
+ "window_end": "2026-12-03T09:00:00+09:00",
+ "count": 3,
+ "items": [
+  {
+   "outlet": "헤럴드경제",
+   "title": "‘AI로 그리는 해양수도 부산 포럼’ 성료",
+   "url": "https://biz.heraldcorp.com/article/10957503?ref=naver",
+   "published": "2026-12-03T08:59:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "글로벌경제",
+   "title": "부산정보산업진흥원, 경남정보대서 'AI로 그리는 해양수도 부산포럼' 행...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889310",
+   "published": "2026-12-02T21:06:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "한스경제",
+   "title": "부산정보산업진흥원, AI로 그리는\"해양수도부산\"포럼",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889746",
+   "published": "2026-12-02T20:10:00+09:00",
+   "via": "naver",
+   "in_title": false
+  }
+ ]
+}
