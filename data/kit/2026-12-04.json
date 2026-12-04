@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-04",
+ "window_start": "2026-12-03T09:00:00+09:00",
+ "window_end": "2026-12-04T09:00:00+09:00",
+ "count": 12,
+ "items": [
+  {
+   "outlet": "글로벌경제",
+   "title": "경남정보大, '2026 전문대학 혁신지원사업 성과전시회' 행사 개최",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889509",
+   "published": "2026-12-03T23:08:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "한스경제",
+   "title": "김태상 총장\"학생들이 직접만든 성과 한자리\" 경남정보대, 교육혁신",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890233",
+   "published": "2026-12-03T19:24:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "머니투데이",
+   "title": "경남정보대 혁신지원사업 성과전시회 개최",
+   "url": "https://www.mt.co.kr/policy/2026/12/03/2026120318013096142",
+   "published": "2026-12-03T18:06:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "한국대학신문",
+   "title": "경남정보대, 'AX ON, 혁신 ON' 혁신지원사업 성과전시회 개최",
+   "url": "https://news.unn.net/news/articleView.html?idxno=601987",
+   "published": "2026-12-03T17:16:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "국제뉴스",
+   "title": "경남정보대 'AX ON, 혁신 ON' 혁신지원사업 성과전시회",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771646",
+   "published": "2026-12-03T17:14:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "부산일보",
+   "title": "경남정보대, ‘전문대학 혁신지원사업 성과전시회’ 성료",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026120317110928638",
+   "published": "2026-12-03T17:12:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "부산일보",
+   "title": "동의과학대, 인도네시아서 유학생 유치 활동",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026120314185508240",
+   "published": "2026-12-03T14:20:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "머니투데이",
+   "title": "\"부산에서 꿈 펼치세요\" 동의과학대, 인니에서 '유학박람회'",
+   "url": "https://www.mt.co.kr/policy/2026/12/03/2026120313403422412",
+   "published": "2026-12-03T13:57:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "부산일보",
+   "title": "부산정보산업진흥원, ‘K-해양 AI 벨트 조성’ 전략 한자리에",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026120310010388560",
+   "published": "2026-12-03T10:04:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "한국대학신문",
+   "title": "동의과학대, 인도네시아서 해외 유학생 유치 및 국제교류 확대 나서",
+   "url": "https://news.unn.net/news/articleView.html?idxno=601910",
+   "published": "2026-12-03T09:22:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "서울파이낸스",
+   "title": "경남정보대, AI 활용 교육성과·학과별 혁신사례 공유",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90OXF5SVRabDFrU2RHMG5ORURPc19JSWhqZDAzOHhyaEtRQk9OX1VscGNFMkVhZHFaTkgybjJ0SW1NRlVQbG5KcldMU2h1dkl1UncwSUlxQ3FCUFJGbG1VNGpmZ3ZwNjdvTmc?oc=5",
+   "published": "2026-12-04T08:40:09+09:00",
+   "via": "google",
+   "in_title": true
+  },
+  {
+   "outlet": "국제신문",
+   "title": "경남정보대 등 부산지역 5개 전문대학, ‘글로벌 캠퍼스 메이트 멘토챌린지 경진대회’ 개최",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0lFd1NyMTREdWxXeUJvdjI0bm1HNFp5ek5fQnlDUElHSTdGQVB3ci1vYWFxX3dfSzFNblNxOXk4dmhSbVJhWk5QWlZFUWxJRVAydk1RSkFteVEzMjZLMzdoT01UbnQ0YjVkSS03WHFOdFZjNUhuT2NiSE5hc08wbWFBWlBiZmRuS2JR?oc=5",
+   "published": "2026-12-03T19:36:00+09:00",
+   "via": "google",
+   "in_title": true
+  }
+ ]
+}
