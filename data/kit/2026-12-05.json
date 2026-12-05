@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-05",
+ "window_start": "2026-12-04T09:00:00+09:00",
+ "window_end": "2026-12-05T09:00:00+09:00",
+ "count": 22,
+ "items": [
+  {
+   "outlet": "국제뉴스",
+   "title": "부산정보산업진흥원 'AI로 그리는 해양수도 부산 포럼' 성료",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772976",
+   "published": "2026-12-04T22:34:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "한스경제",
+   "title": "[경남정보대학교 오늘] 임상병리과 학생들 우수상VS수영 대회 최우수상",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890707",
+   "published": "2026-12-04T21:36:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "아이뉴스24",
+   "title": "경남정보대 간호학과 학생, 수영구 로컬 콘텐츠 경진대회 최우수상",
+   "url": "http://www.inews24.com/view/2034185",
+   "published": "2026-12-04T18:59:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "국제신문",
+   "title": "경남정보대 임상병리과, 대한임상생리검사학회 학생포럼 우수상",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261204.99099001439",
+   "published": "2026-12-04T18:19:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "국제신문",
+   "title": "경남정보대, 혁신지원사업 성과전시회 개최",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261203.99099001321",
+   "published": "2026-12-04T18:19:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "국제신문",
+   "title": "경남정보대 간호학과 학생, 수영구 로컬 콘텐츠 경진대회 최우수상",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261204.99099001597",
+   "published": "2026-12-04T17:58:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "글로벌이코노믹",
+   "title": "경남정보대, 지역 돌봄 아이디어부터 임상연구까지 잇단 수상",
+   "url": "https://www.g-enews.com/view.php?ud=20261204155105194037f21df127_1",
+   "published": "2026-12-04T17:04:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "내외경제TV",
+   "title": "경남정보대, 전문대학 혁신지원사업 성과전시회…AI 교육성과 공유",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028439",
+   "published": "2026-12-04T16:56:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "국제뉴스",
+   "title": "경남정보대 재학생, 로컬 콘텐츠 경진대회 '최우수상' 수상",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772613",
+   "published": "2026-12-04T15:16:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "아시아경제",
+   "title": "경남정보대 간호학과 유수진 학생, 수영구 로컬 콘텐츠 경진대회 최우수...",
+   "url": "https://view.asiae.co.kr/article/2026120415012913861",
+   "published": "2026-12-04T15:01:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "데일리한국",
+   "title": "경남정보대, 임상생리검사학회·로컬콘텐츠 대회 잇단 수상",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432386",
+   "published": "2026-12-04T14:58:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "부산일보",
+   "title": "경남정보대 간호학과 재학생, ‘로컬 콘텐츠 개발 경진대회’서 최우수...",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026120414443822656",
+   "published": "2026-12-04T14:45:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "부산일보",
+   "title": "부산경상대, 입시 역량 강화 ‘교수 워크숍’ 개최",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026120413550479337",
+   "published": "2026-12-04T14:04:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "한국대학신문",
+   "title": "경남정보대 간호학과 재학생, 로컬 콘텐츠 경진대회 최우수상 수상",
+   "url": "https://news.unn.net/news/articleView.html?idxno=602035",
+   "published": "2026-12-04T13:50:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "국제뉴스",
+   "title": "경남정보대 임상병리과, 대한임상생리검사학회 학생포럼 '우수상'",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772401",
+   "published": "2026-12-04T13:02:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "민주신문",
+   "title": "[부산은 오늘] 부산시교육청·경남정보대·국립부경대",
+   "url": "http://www.iminju.net/news/articleView.html?idxno=173595",
+   "published": "2026-12-04T09:54:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "베타뉴스",
+   "title": "전극 부착 위치가 가른 측정 정확도…경남정보대 임상병리과, 학술대회...",
+   "url": "https://www.betanews.net/article/view/beta202612040018",
+   "published": "2026-12-04T09:48:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "아시아경제",
+   "title": "같은 사람인데 검사 결과 다르다?… 경남정보대 임상병리과, 대한임상생...",
+   "url": "https://view.asiae.co.kr/article/2026120409395057209",
+   "published": "2026-12-04T09:39:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "펜앤마이크",
+   "title": "경남정보대 임상병리과, '뒤정강신경' 관련 연구로 학술대회서 우수상",
+   "url": "https://www.pennmike.com/news/articleView.html?idxno=133492",
+   "published": "2026-12-04T09:28:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "대한경제",
+   "title": "[부산ㆍ경남 대학 브리핑 모음(12월4일)] 인제대, 지속가능발전 목표 17...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031905396810943",
+   "published": "2026-12-04T09:02:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "한스경제",
+   "title": "경남정보대 성과, 임상병리과 학생들 우수상VS수영 대회 최우수상",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PTkZQeHMxTWtPekdzX1NIRW1ScmEweVNCZ1UyX2xMdURSb213NHlyeko1bjhiX1U0cG9QSGpsRFFMSGVRaU1mb2NWeDJJSm1LUmgxWVgxQU9NSkx5OXlDeUtjczJncDBuM0Zv0gFvQVVfeXFMT0c4cHFXby1iclk0MTZvLXFpQ1VhMXE2ZjA5WTZGOGpjNXFoY2VuUFVXU2NrMHYwZkE0eDVBR3dJWTVtT1d3YnlrMTlsQ01GV0pTaWdsd203ZE44SUVlZlhBUVJqMks0amZXTC1zU3dV?oc=5",
+   "published": "2026-12-04T21:35:35+09:00",
+   "via": "google",
+   "in_title": true
+  },
+  {
+   "outlet": "시사매거진",
+   "title": "경남정보대 간호학과 학생, 전국 로컬 콘텐츠 경진대회 최우수상",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Zd2pRaFNVdV9fQ0ZWbkNWODdST2F3TmFUZW5DNGxGR0dUdml3UkUtcFplVlo1c3FCZklyRnl6Q0RBcmZ1NVFqZUpneGRVS2xKVXZ5c0hVVUw3SzBjT056VldR?oc=5",
+   "published": "2026-12-04T16:10:13+09:00",
+   "via": "google",
+   "in_title": true
+  }
+ ]
+}
