@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-07",
+ "window_start": "2026-12-06T09:00:00+09:00",
+ "window_end": "2026-12-07T09:00:00+09:00",
+ "count": 3,
+ "items": [
+  {
+   "outlet": "대한경제",
+   "title": "[부산ㆍ경남 대학 브리핑 모음(12월7일)] 김현겸 팬스타그룹 회장, 제17...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041944562550074",
+   "published": "2026-12-07T08:22:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "메트로신문",
+   "title": "경남정보대 재학생, 로컬 콘텐츠 경진대회 ‘최우수상’ 수상",
+   "url": "http://www.metroseoul.co.kr/article/20261204500090",
+   "published": "2026-12-06T11:08:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "글로벌경제",
+   "title": "경남정보大, 전국 대학생 로컬 콘텐츠 개발 경진대회에서 최우수상 수상",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889674",
+   "published": "2026-12-06T10:16:00+09:00",
+   "via": "naver",
+   "in_title": true
+  }
+ ]
+}
