@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-11",
+ "window_start": "2026-12-10T09:00:00+09:00",
+ "window_end": "2026-12-11T09:00:00+09:00",
+ "count": 7,
+ "items": [
+  {
+   "outlet": "내외경제TV",
+   "title": "경남정보대 K뷰티스타일리스트과,  패션쇼부터 글로벌 채용박람회까지...",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028723",
+   "published": "2026-12-10T16:22:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "국제신문",
+   "title": "경남정보대 K뷰티스타일리스트과, 뷰티 산업 현장 체험",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261209.99099003219",
+   "published": "2026-12-10T15:31:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "국제신문",
+   "title": "경남정보대, 재학생 탄소중립 아이디어 챌린지 개최",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261208.99099002541",
+   "published": "2026-12-10T15:31:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "한국대학신문",
+   "title": "경남정보대, 뷰티 산업체 견학·채용박람회 참가…학생 전원 디플로마",
+   "url": "https://news.unn.net/news/articleView.html?idxno=602280",
+   "published": "2026-12-10T15:28:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "민주신문",
+   "title": "[부산은 오늘] 부산시교육청·경남정보대·국립부경대",
+   "url": "http://www.iminju.net/news/articleView.html?idxno=173871",
+   "published": "2026-12-10T10:02:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "대한경제",
+   "title": "[부산ㆍ경남 대학 브리핑 모음(12월10일)] 경남정보대 K뷰티스타일리스...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091743087340701",
+   "published": "2026-12-10T09:22:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "글로벌경제",
+   "title": "경남정보大, 런웨이서 글로벌 취업까지…현장형 K뷰티 인재 양성 나서",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890180",
+   "published": "2026-12-10T09:02:00+09:00",
+   "via": "naver",
+   "in_title": true
+  }
+ ]
+}
