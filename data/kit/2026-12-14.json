@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-14",
+ "window_start": "2026-12-13T09:00:00+09:00",
+ "window_end": "2026-12-14T09:00:00+09:00",
+ "count": 4,
+ "items": [
+  {
+   "outlet": "대한경제",
+   "title": "[부산ㆍ경남 대학 브리핑 모음(12월14일)] 동의대 펜싱부, 제27회 전국대...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612112139440870010",
+   "published": "2026-12-14T07:40:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "쿠키뉴스",
+   "title": "‘케데헌’ 감독 모교 총장단 부산행부터 늦깎이 붓끝 결실까지…부산...",
+   "url": "https://www.kukinews.com/article/view/kuk202612130051?mtm_campaign=naver",
+   "published": "2026-12-13T21:36:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "부산일보",
+   "title": "경남정보대 성인학습자, 부산국제예술제서 수상",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026121312170122538",
+   "published": "2026-12-13T14:59:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "서울파이낸스",
+   "title": "경남정보대 성인학습자 13명, 부산국제예술제 전통미술 부문 수상",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPRDBIdmtYLW8yRW54Q3BxSWNLZWNqR0FNZExkRkpJWDM0U0dvZURUTWRvWmNFRkRmZUFTdS1Mdmc2SjRJOGtVTjY5bm5TRDJ0aExfUC0xdkxlTk93OGpMTkVXbWEwMTNPanc?oc=5",
+   "published": "2026-12-14T08:20:00+09:00",
+   "via": "google",
+   "in_title": true
+  }
+ ]
+}
