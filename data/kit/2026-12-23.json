@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-23",
+ "window_start": "2026-12-22T09:00:00+09:00",
+ "window_end": "2026-12-23T09:00:00+09:00",
+ "count": 4,
+ "items": [
+  {
+   "outlet": "메트로신문",
+   "title": "경남정보대, 미얀마 교육기관 21곳과 유학생 유치 협약 체결",
+   "url": "https://www.metroseoul.co.kr/article/20261221501308",
+   "published": "2026-12-22T10:12:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "서울파이낸스",
+   "title": "[부산대학가] 동의과학대, 인도·인도네시아·키르기스스탄 대학과 국제...",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=646416",
+   "published": "2026-12-22T09:15:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "머니투데이",
+   "title": "경남정보대 미얀마서 유학박람회 개최",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUZWlHWnJ1M0VPWE1BTE1HN0h3SVkyOVNQeDd3QUs1OWxSUVRNUzJEZVV4TEJBcWFWUm1Da0FQSmpTRkhEcXFJSzVEdDdGUzFUOEdLcnZnYkRDZGJJbkhiYXJqX0lUSER6NFHSAW9BVV95cUxPUmRnZ2lNLVlUSzJqbFBHNWctT1VzQUpiWGNFMnRBRm5FQ0JlVWFEQldwT19yeVhOZ3dDMHZQTFplMms0Z0hUS2hIUExsZFFsWXNTd2J1WXhGdThMSzBuUlUwZnJkeFYzd2pZZmJOUUU?oc=5",
+   "published": "2026-12-22T10:51:37+09:00",
+   "via": "google",
+   "in_title": true
+  },
+  {
+   "outlet": "시사매거진",
+   "title": "경남정보대, 미얀마 교육기관 21곳과 협약…취업 연계 유학생 유치",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMNEt4bHhvY0Zoekd2RGtkbEhfOEJVQWQwTm9IWkx0VmRVd2sxVVAwczV6N3BCLTVrMDg2OVJxckNrTEY4a2lNVU1tTFdRYzc0YV9SbldUcDdXR3A2MU9LdTBR?oc=5",
+   "published": "2026-12-22T12:59:46+09:00",
+   "via": "google",
+   "in_title": true
+  }
+ ]
+}
