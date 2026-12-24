@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-24",
+ "window_start": "2026-12-23T09:00:00+09:00",
+ "window_end": "2026-12-24T09:00:00+09:00",
+ "count": 9,
+ "items": [
+  {
+   "outlet": "대한경제",
+   "title": "[부산ㆍ경남 대학 브리핑 모음(12월24일)] 국립창원대 학생팀, 878개 팀 ...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231543146230661",
+   "published": "2026-12-24T08:42:00+09:00",
+   "via": "naver",
+   "in_title": false
+  },
+  {
+   "outlet": "한국대학신문",
+   "title": "경남정보대, 조경기능사 교육 운영…최종 합격자 8명 배출",
+   "url": "https://news.unn.net/news/articleView.html?idxno=603219",
+   "published": "2026-12-24T08:16:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "글로벌경제",
+   "title": "경남정보大, 조경인력 양성…조경기능사 국가자격증 8명 배출",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891832",
+   "published": "2026-12-24T00:56:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "아이뉴스24",
+   "title": "경남정보대, 조경기능사 자격 취득자 8명 배출…지역 맞춤형 직업교육 ...",
+   "url": "http://www.inews24.com/view/9991510",
+   "published": "2026-12-23T19:27:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "베타뉴스",
+   "title": "스터디원 10명 중 8명 합격…경남정보대 조경기능사 과정 '눈길'",
+   "url": "https://www.betanews.net/article/view/beta202612230138",
+   "published": "2026-12-23T16:30:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "국제뉴스",
+   "title": "경남정보대, 평생직업교육 통해 조경기능사 8명 배출",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791283",
+   "published": "2026-12-23T16:22:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "부산일보",
+   "title": "경남정보대, 지역 맞춤형 평생직업교육 성과… 조경기능사 8명 배출",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026122316073037939",
+   "published": "2026-12-23T16:08:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "시사매거진",
+   "title": "경남정보대 조경 학습동아리 10명 중 8명 국가자격시험 합격",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wOVp2RDVFWGlBekJNV3g3Y3FTZTltN0draXJjS1BGOExzRnREaWdoN1BuRjlFazRxSzNTUkxlaExwRWhIX1l6UnRxWFNaYjdGUXZ6cW1QSEJITm9nREVta09B?oc=5",
+   "published": "2026-12-23T17:01:03+09:00",
+   "via": "google",
+   "in_title": true
+  },
+  {
+   "outlet": "국제신문",
+   "title": "경남정보대, 지역 맞춤형 평생직업교육으로 조경기능사 8명 배출",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSEpLQ2ZDY3BYMGlJZ25UQThtT01aZHB4UHdHZzJiRldsNWRSRHBreDhucGZWaGlXRXh5S3M5RktyYl8weVZlX3hhLTJMU2szT3FSSW5LQ25OSUcySE5ZS3RjdW5ERnZZY3lGbWZrTDVScDdaQjZyY3RJU19tMmQ4ci12QnhRME9yZmRseC1B?oc=5",
+   "published": "2026-12-23T16:28:00+09:00",
+   "via": "google",
+   "in_title": true
+  }
+ ]
+}
