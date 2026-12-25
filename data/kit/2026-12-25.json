@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-25",
+ "window_start": "2026-12-24T09:00:00+09:00",
+ "window_end": "2026-12-25T09:00:00+09:00",
+ "count": 4,
+ "items": [
+  {
+   "outlet": "국제신문",
+   "title": "경남정보대, 미얀마서 유학박람회 개최",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261221.99099006766",
+   "published": "2026-12-24T15:42:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "국제신문",
+   "title": "경남정보대, 조경기능사 국가자격증 합격자 8명 배출",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.99099007878",
+   "published": "2026-12-24T15:42:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "국제신문",
+   "title": "경남정보대, 한·일 반도체 현장학습으로 글로벌 기술 체험",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261221.99099006956",
+   "published": "2026-12-24T15:42:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "아시아경제",
+   "title": "국가정원 앞둔 부산 서부권… 경남정보대, 지역 맞춤형 조경기능사 8명...",
+   "url": "https://view.asiae.co.kr/article/2026122413444544313",
+   "published": "2026-12-24T13:44:00+09:00",
+   "via": "naver",
+   "in_title": true
+  }
+ ]
+}
