@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-31",
+ "window_start": "2026-12-30T09:00:00+09:00",
+ "window_end": "2026-12-31T09:00:00+09:00",
+ "count": 11,
+ "items": [
+  {
+   "outlet": "국제신문",
+   "title": "경남정보대, ‘제2회 K-슈즈 메이킹 챌린지’ 개최",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261229.99099009473",
+   "published": "2026-12-30T18:14:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "메트로신문",
+   "title": "경남정보대 재학생, ‘모두의 창업’ 2라운드 진출",
+   "url": "https://www.metroseoul.co.kr/article/20261230500861",
+   "published": "2026-12-30T16:08:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "한국대학신문",
+   "title": "김유정 경남정보대 학생, '모두의 창업 프로젝트' 2라운드 진출자로 선...",
+   "url": "https://news.unn.net/news/articleView.html?idxno=603504",
+   "published": "2026-12-30T15:52:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "부산일보",
+   "title": "경남정보대 김유정 학생, 한식 디저트로 ‘모두의 창업’ 2라운드 진출",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026123015001529865",
+   "published": "2026-12-30T15:02:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "데일리한국",
+   "title": "한식 디저트로 42대 1 뚫었다… 경남정보대 학생, '모두의 창업' 2라운드...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440215",
+   "published": "2026-12-30T14:46:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "아이뉴스24",
+   "title": "경남정보대 김유정 학생, '모두의 창업' 2라운드 진출…42대 1 경쟁 뚫어",
+   "url": "http://www.inews24.com/view/9993564",
+   "published": "2026-12-30T14:05:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "아시아경제",
+   "title": "경남정보대 김유정, 중기부 ‘모두의 창업’ 2라운드 진출… 42대 1 경쟁...",
+   "url": "https://view.asiae.co.kr/article/2026123011081832107",
+   "published": "2026-12-30T11:08:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "국제뉴스",
+   "title": "경남정보대 AI창업학과 재학생, 중기부 '모두의 창업' 2라운드 진출",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796360",
+   "published": "2026-12-30T10:48:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "민주신문",
+   "title": "[부산은 오늘] 부산시교육청·경남정보대·국립부경대",
+   "url": "http://www.iminju.net/news/articleView.html?idxno=174833",
+   "published": "2026-12-30T10:02:00+09:00",
+   "via": "naver",
+   "in_title": true
+  },
+  {
+   "outlet": "시사매거진",
+   "title": "경남정보대 호텔외식조리학과, 동문 CEO 초청 창업특강 개최",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wZVVLb09icm1WWEJjUXN2eXktbEJxV3BoOWVvTjhkZUFMYjJuUUNQSzl2ZWlUUm9wSUtCVU5SbTB3YjZGb3hmeXN3QVVxXzNfY21rYUhxdjMzNTU4R0d3SVB3?oc=5",
+   "published": "2026-12-30T20:35:56+09:00",
+   "via": "google",
+   "in_title": true
+  },
+  {
+   "outlet": "국제신문",
+   "title": "경남정보대학교 ‘제2회 K-슈즈 메이킹 챌린지’ 개최",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT0UwNDhFTWRndlJNeExWbVdyRzlKY2t0UXFuYjBOdzRfTFlSbHoyLXRmalNyNnFYXzNsWWVFQndaU1FJN0xUSE1rb0czZ2d2ZVBYQ25NbFpjT2NYQ3FZMWp2NUxxMVJzY3gycFRqd0tTRGhyVk9jalZfMkVuWG1uZDA0cEl6bURZd3I1Ukx5SWY2Rk0?oc=5",
+   "published": "2026-12-30T19:31:00+09:00",
+   "via": "google",
+   "in_title": true
+  }
+ ]
+}
